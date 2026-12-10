@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro Timer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Pomodoro Timer</h1>
+        
+        <div class="timer-container">
+            <svg class="progress-ring" width="300" height="300">
+                <circle class="ring-bg" cx="150" cy="150" r="140"></circle>
+                <circle class="ring-progress" cx="150" cy="150" r="140"></circle>
+            </svg>
+            <div class="digital-time">25:00</div>
+        </div>
+        
+        <div class="settings-section">
+            <h2>Settings</h2>
+            <div class="settings-controls">
+                <div class="setting-item">
+                    <label for="focus-minutes">Focus Minutes:</label>
+                    <input type="number" id="focus-minutes" value="25" min="1" max="60">
+                </div>
+                <div class="setting-item">
+                    <label for="short-break-minutes">Short Break Minutes:</label>
+                    <input type="number" id="short-break-minutes" value="5" min="1" max="30">
+                </div>
+                <div class="setting-item">
+                    <label for="long-break-minutes">Long Break Minutes:</label>
+                    <input type="number" id="long-break-minutes" value="15" min="1" max="60">
+                </div>
+                <div class="setting-item">
+                    <label for="rounds-before-long">Rounds Before Long Break:</label>
+                    <input type="number" id="rounds-before-long" value="4" min="1" max="10">
+                </div>
+            </div>
+            <button id="apply-settings-btn" class="btn btn-secondary">Apply Settings</button>
+        </div>
+        
+        <div class="buttons">
+            <button id="start-btn" class="btn btn-primary">Start</button>
+            <button id="reset-btn" class="btn btn-secondary">Reset</button>
+        </div>
+        
+        <a href="guide.html" class="btn btn-guide">Open Guide</a>
+    </div>
+    
+    <script src="script.js" defer></script>
+</body>
+</html>
